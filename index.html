@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5a0f27">
+<title>Happy Birthday, Ari ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<radialGradient id="gPink" cx=".32" cy=".28" r=".9"><stop offset="0" stop-color="#fff"/><stop offset=".22" stop-color="#ffc4da"/><stop offset=".65" stop-color="#ee6c9b"/><stop offset="1" stop-color="#9d1f4c"/></radialGradient>
+<radialGradient id="gCherry" cx=".32" cy=".28" r=".9"><stop offset="0" stop-color="#ffd5dc"/><stop offset=".25" stop-color="#e8365a"/><stop offset=".75" stop-color="#a30b30"/><stop offset="1" stop-color="#4d0517"/></radialGradient>
+<linearGradient id="gChrome" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#b9bfcc"/><stop offset=".48" stop-color="#f7f8fb"/><stop offset=".55" stop-color="#6f7485"/><stop offset=".8" stop-color="#e4d5df"/><stop offset="1" stop-color="#8b8d9c"/></linearGradient>
+</defs>
+<symbol id="heart" viewBox="0 0 100 92"><path fill="url(#gPink)" d="M50 90C20 68 3 50 3 29 3 14 14 3 28 3c10 0 18 6 22 15C54 9 62 3 72 3c14 0 25 11 25 26 0 21-17 39-47 61z"/><ellipse cx="25" cy="22" rx="13" ry="7" transform="rotate(-38 25 22)" fill="#fff" opacity=".85"/></symbol>
+<symbol id="cheart" viewBox="0 0 100 92"><path fill="url(#gCherry)" d="M50 90C20 68 3 50 3 29 3 14 14 3 28 3c10 0 18 6 22 15C54 9 62 3 72 3c14 0 25 11 25 26 0 21-17 39-47 61z"/><ellipse cx="25" cy="22" rx="13" ry="7" transform="rotate(-38 25 22)" fill="#fff" opacity=".7"/></symbol>
+<symbol id="star" viewBox="0 0 100 100"><path fill="url(#gChrome)" stroke="#fff" stroke-width="1.5" d="M50 1C55 32 68 45 99 50 68 55 55 68 50 99 45 68 32 55 1 50 32 45 45 32 50 1z"/></symbol>
+<symbol id="cherry" viewBox="0 0 100 100"><path d="M30 66C34 36 52 18 76 8M70 70C68 44 68 26 76 8" fill="none" stroke="#5d6b35" stroke-width="4" stroke-linecap="round"/><path d="M76 8c8-7 17-6 22 0-7 8-15 8-22 0z" fill="#7d8c45"/><circle cx="29" cy="76" r="22" fill="url(#gCherry)"/><circle cx="71" cy="78" r="20" fill="url(#gCherry)"/><ellipse cx="21" cy="68" rx="7" ry="4" fill="#fff" opacity=".8" transform="rotate(-35 21 68)"/><ellipse cx="64" cy="71" rx="6" ry="3.5" fill="#fff" opacity=".8" transform="rotate(-35 64 71)"/></symbol>
+<symbol id="bow" viewBox="0 0 120 90"><g fill="url(#gCherry)"><path d="M56 34C36 4 6 2 5 24s24 32 51 18z"/><path d="M64 34C84 4 114 2 115 24S91 56 64 42z"/><path d="M53 45 26 86l17-5 7 9 14-42zM67 45l27 41-17-5-7 9-14-42z"/><rect x="48" y="27" width="24" height="24" rx="9"/></g><path d="M16 18c6-9 18-8 26-1M104 18c-6-9-18-8-26-1" fill="none" stroke="#fff" stroke-width="3" opacity=".6" stroke-linecap="round"/></symbol>
+</svg>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<main>
+<!-- 1. HERO -->
+<section class="hero" id="top">
+  <div class="checker" aria-hidden="true"></div>
+  <svg class="deco float d1" style="" aria-hidden="true"><use href="#heart"/></svg><svg class="deco spin d2" style="" aria-hidden="true"><use href="#star"/></svg><svg class="deco sway d3" style="" aria-hidden="true"><use href="#cherry"/></svg><svg class="deco sway d4" style="" aria-hidden="true"><use href="#bow"/></svg><svg class="deco spin d5" style="" aria-hidden="true"><use href="#star"/></svg><svg class="deco float d6" style="" aria-hidden="true"><use href="#cheart"/></svg>
+  <h1><span class="happy">HAPPY</span> <span class="bday">BIRTHDAY</span> <span class="name" data-text="ARI">ARI</span></h1>
+  <p class="ticket"><span>the big day</span><strong id="birthday">26 / 12 / 2026</strong></p>
+  <p class="signature">made with love by Dody ♡</p>
+  <a class="pill" href="#gallery">Start celebrating</a>
+  <div class="ribbon r1" aria-hidden="true"><div><span>it’s Ari’s day <b>✦</b> it’s Ari’s day <b>✦</b> it’s Ari’s day <b>✦</b> it’s Ari’s day <b>✦</b> </span><span>it’s Ari’s day <b>✦</b> it’s Ari’s day <b>✦</b> it’s Ari’s day <b>✦</b> it’s Ari’s day <b>✦</b> </span></div></div>
+</section>
+
+<!-- 2. PHOTO GALLERY -->
+<section class="gallery" id="gallery">
+  <h2><span>pretty little</span> moments</h2>
+  <div class="collage">
+    <figure class="shot s1"><i class="tape"></i><button type="button" aria-label="View photo 1 fullscreen"><img src="assets/moment-1.jpg" width="1061" height="1886" alt="Sooae and Eunhyeok embracing in a golden hallway"></button><figcaption>golden hour, golden hearts</figcaption></figure>
+    <figure class="shot s2"><button type="button" aria-label="View photo 2 fullscreen"><img src="assets/moment-2.jpg" width="719" height="986" alt="Eunhyeok and Sooae in matching bunny ears"></button><figcaption>bunny club, members: 2</figcaption></figure>
+    <figure class="shot s3"><i class="tape"></i><button type="button" aria-label="View photo 3 fullscreen"><img src="assets/moment-3.jpg" width="736" height="920" alt="Eunhyeok leaning close to Sooae, both in hoodies"></button><figcaption>um… hi?</figcaption></figure>
+    <figure class="shot s4"><button type="button" aria-label="View photo 4 fullscreen"><img src="assets/moment-4.jpg" width="1080" height="1438" alt="Sooae holding Eunhyeok by the collar"></button><figcaption>the tension!!</figcaption></figure>
+    <span class="sticker k1">so cute</span><span class="sticker k2">obsessed ♡</span><span class="sticker k3">swoon</span>
+    <svg class="deco sway b1" style="" aria-hidden="true"><use href="#bow"/></svg><svg class="deco float b2" style="" aria-hidden="true"><use href="#heart"/></svg><svg class="deco spin b3" style="" aria-hidden="true"><use href="#star"/></svg><svg class="deco sway b4" style="" aria-hidden="true"><use href="#cherry"/></svg>
+  </div>
+</section>
+
+<!-- 3. A MESSAGE FOR ARI -->
+<section class="message" id="message">
+  <h2><span>a note,</span> for you</h2>
+  <div class="note-wrap">
+    <svg class="deco sway n1" style="" aria-hidden="true"><use href="#bow"/></svg><svg class="deco float n2" style="" aria-hidden="true"><use href="#heart"/></svg>
+    <button type="button" class="cover" id="cover" aria-controls="note" aria-expanded="false">
+      <svg viewBox="0 0 100 92" aria-hidden="true"><use href="#cheart"/></svg>
+      <strong>For Ari</strong><span>tap to unfold</span>
+    </button>
+    <article class="note" id="note" tabindex="-1">
+      <p>To my lovely Ari,</p>
+      <p>I hope your birthday is filled with all the happiness, love and beautiful little moments you deserve.</p>
+      <p>May this year bring you countless reasons to smile and memories you’ll always cherish.</p>
+      <p>You deserve the sweetest things in life.</p>
+      <p>Happy Birthday, Ari!</p>
+      <p class="from">Love, Dody ♡</p>
+    </article>
+  </div>
+</section>
+
+<!-- 4. LITTLE SURPRISES -->
+<section class="surprises" id="surprises">
+  <h2><span>little</span> surprises</h2>
+  <p class="lead">Three boxes, one shiny button and some very chatty candy.</p>
+  <div class="gifts"><button type="button" class="gift g1" data-title="Gift number one" data-msg="A coupon for one very big hug. It never expires. ♡" aria-label="Open gift number one">
+<span class="lid"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#bow"/></svg></span><span class="body"></span><span class="tag">open me</span></button><button type="button" class="gift g2" data-title="Gift number two" data-msg="Official rule: today you get the first slice, the best seat and the last word." aria-label="Open gift number two">
+<span class="lid"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#bow"/></svg></span><span class="body"></span><span class="tag">open me</span></button><button type="button" class="gift g3" data-title="Gift number three" data-msg="A pocketful of luck for the year ahead. Use all of it. ✦" aria-label="Open gift number three">
+<span class="lid"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#bow"/></svg></span><span class="body"></span><span class="tag">open me</span></button></div>
+
+  <div class="candy" role="group" aria-label="Candy hearts">
+    <button type="button" data-say="cutie ♡"><svg viewBox="0 0 100 92"><use href="#heart"/></svg><span>tap</span></button>
+    <button type="button" data-say="so loved"><svg viewBox="0 0 100 92"><use href="#cheart"/></svg><span>me</span></button>
+    <button type="button" data-say="iconic"><svg viewBox="0 0 100 92"><use href="#heart"/></svg><span>too</span></button>
+  </div>
+
+  <div class="secret">
+    <button type="button" class="jelly" id="secretBtn" aria-expanded="false">Press for a secret</button>
+    <p class="secret-text" id="secretText" aria-live="polite" hidden>Secret: this whole page was made because your smile is worth the effort. ♡</p>
+  </div>
+
+  <div class="meter">
+    <button type="button" id="love" aria-label="Add a little love"><svg viewBox="0 0 100 92"><use href="#cheart"/></svg></button>
+    <div class="bar"><i id="fill"></i></div>
+    <p id="loveText" aria-live="polite">Tap the heart to fill the love meter</p>
+  </div>
+</section>
+
+<!-- 5. BIRTHDAY CORNER -->
+<section class="corner" id="corner">
+  <h2><span>make a</span> wish</h2>
+  <p class="lead">Tap every candle to blow it out.</p>
+  <div class="cake">
+    <svg viewBox="0 0 400 330" role="img" aria-label="A pink heart-shaped cake with cherries">
+      <ellipse cx="200" cy="292" rx="185" ry="30" fill="url(#gChrome)"/>
+      <path id="hs" d="M200 250C110 210 36 175 36 112 36 75 68 56 108 56c42 0 76 18 92 44 16-26 50-44 92-44 40 0 72 19 72 56 0 63-74 98-164 138z" transform="translate(0 34)" fill="#d9668c"/>
+      <path d="M36 112v34M364 112v34" stroke="#d9668c" stroke-width="2"/>
+      <path d="M200 250C110 210 36 175 36 112 36 75 68 56 108 56c42 0 76 18 92 44 16-26 50-44 92-44 40 0 72 19 72 56 0 63-74 98-164 138z" fill="#ffc9da" stroke="#fff6ee" stroke-width="13" stroke-dasharray="0 17" stroke-linecap="round"/>
+      <path d="M36 146c0 62 74 98 164 138 90-40 164-75 164-138" fill="none" stroke="#fff6ee" stroke-width="12" stroke-dasharray="0 16" stroke-linecap="round"/>
+      <path d="M40 140q20 34 40 14t38 32q20 28 40 22t42 36q22-30 42-30t40-28q20 6 38-26t40-20" fill="none" stroke="#fff6ee" stroke-width="5" stroke-linecap="round"/>
+      <text x="200" y="182" text-anchor="middle" class="icing">Ari</text>
+      <use href="#cherry" x="58" y="78" width="46" height="46"/><use href="#cherry" x="296" y="78" width="46" height="46"/><use href="#cherry" x="178" y="200" width="44" height="44"/>
+    </svg>
+    <div id="candles"></div>
+  </div>
+  <p class="status" id="status" aria-live="polite"></p>
+  <button type="button" class="pill" id="relight" hidden>Relight the candles</button>
+</section>
+
+<!-- 7. FINAL DISPLAY -->
+<section class="finale" id="finale">
+  <div class="rays" aria-hidden="true"></div>
+  <svg class="deco float f1" style="" aria-hidden="true"><use href="#heart"/></svg><svg class="deco spin f2" style="" aria-hidden="true"><use href="#star"/></svg><svg class="deco sway f3" style="" aria-hidden="true"><use href="#cherry"/></svg><svg class="deco float f4" style="" aria-hidden="true"><use href="#cheart"/></svg><svg class="deco spin f5" style="" aria-hidden="true"><use href="#star"/></svg><svg class="deco sway f6" style="" aria-hidden="true"><use href="#bow"/></svg>
+  <h2 class="big"><span>HAPPY</span> <span>BIRTHDAY,</span> <span class="name" data-text="ARI!">ARI!</span></h2>
+  <p class="wishline">Hope your day is as lovely as you are.</p>
+  <p class="cheer">Forever cheering for you,<br>Dody ♡</p>
+  <button type="button" class="pill" id="replay">Replay the celebration</button>
+  <div class="ribbon r2" aria-hidden="true"><div><span>happy birthday Ari <b>✦</b> happy birthday Ari <b>✦</b> happy birthday Ari <b>✦</b> happy birthday Ari <b>✦</b> </span><span>happy birthday Ari <b>✦</b> happy birthday Ari <b>✦</b> happy birthday Ari <b>✦</b> happy birthday Ari <b>✦</b> </span></div></div>
+</section>
+</main>
+
+<dialog id="viewer" aria-label="Photo viewer">
+  <button type="button" class="v x" aria-label="Close">×</button>
+  <figure><img id="vimg" src="assets/moment-1.jpg" alt=""><figcaption id="vcap"></figcaption></figure>
+  <button type="button" class="v p" aria-label="Previous photo">‹</button>
+  <button type="button" class="v n" aria-label="Next photo">›</button>
+</dialog>
+
+<dialog id="popup" aria-labelledby="ptitle">
+  <svg viewBox="0 0 120 90" aria-hidden="true"><use href="#bow"/></svg>
+  <h3 id="ptitle"></h3><p id="pmsg"></p>
+  <form method="dialog"><button class="pill">Keep it ♡</button></form>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
